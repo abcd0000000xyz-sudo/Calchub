@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abcd0000000xyz-sudo.github.io/Calchub/sitemap.xml
